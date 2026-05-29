@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script defer src="js/app.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="logo">🐾 PetCare</div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="consultas.html">Consultas</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="adopcion.html">Adopción</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="carrito.html">🛒 <span id="contador-carrito">0</span></a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="productos">
+
+<h1>Nuestra Tienda 🛍️</h1>
+<p class="subtitulo-tienda">Encuentra alimentos, ropa, premios y accesorios premium para tu mascota.</p>
+
+<div class="filtros">
+<button>🐶 Perros</button>
+<button>🐱 Gatos</button>
+<button>🦴 Premios</button>
+<button>👕 Ropa</button>
+<button>🍖 Alimentos</button>
+</div>
+
+<div class="cards-productos">
+
+<div class="producto">
+    <img src="https://images.unsplash.com/photo-1583512603806-077998240c7a?q=80&w=600&auto=format&fit=crop">
+    <span class="categoria-producto">🍖 Alimentos</span>
+    <h3>Alimento Premium</h3>
+    <p class="descripcion">Nutrición completa para perros adultos.</p>
+    <h4>₡15000</h4>
+
+    <div class="cantidad-box">
+        <label>Cantidad:</label>
+        <input type="number" id="cantidad1" value="1" min="1">
+    </div>
+
+    <button onclick="agregarCarrito('Alimento Premium',15000, document.getElementById('cantidad1').value)">
+    Agregar al carrito
+    </button>
+</div>
+
+<div class="producto">
+    <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?q=80&w=600&auto=format&fit=crop">
+    <span class="categoria-producto">👕 Ropa</span>
+    <h3>Suéter para Mascotas</h3>
+    <p class="descripcion">Ropa cómoda y moderna para mascotas.</p>
+    <h4>₡12000</h4>
+
+    <div class="cantidad-box">
+        <label>Cantidad:</label>
+        <input type="number" id="cantidad2" value="1" min="1">
+    </div>
+
+    <button onclick="agregarCarrito('Suéter para Mascotas',12000, document.getElementById('cantidad2').value)">
+    Agregar al carrito
+    </button>
+</div>
+
+<div class="producto">
+    <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?q=80&w=600&auto=format&fit=crop">
+    <span class="categoria-producto">🦴 Premios</span>
+    <h3>Premios Naturales</h3>
+    <p class="descripcion">Snacks saludables y deliciosos.</p>
+    <h4>₡8000</h4>
+
+    <div class="cantidad-box">
+        <label>Cantidad:</label>
+        <input type="number" id="cantidad3" value="1" min="1">
+    </div>
+
+    <button onclick="agregarCarrito('Premios Naturales',8000, document.getElementById('cantidad3').value)">
+    Agregar al carrito
+    </button>
+</div>
+
+<div class="producto">
+    <img src="https://images.unsplash.com/photo-1548681528-6a5c45b66b42?q=80&w=600&auto=format&fit=crop">
+    <span class="categoria-producto">🛏️ Accesorios</span>
+    <h3>Cama Deluxe</h3>
+    <p class="descripcion">Cama premium cómoda y elegante.</p>
+    <h4>₡22000</h4>
+
+    <div class="cantidad-box">
+        <label>Cantidad:</label>
+        <input type="number" id="cantidad4" value="1" min="1">
+    </div>
+
+    <button onclick="agregarCarrito('Cama Deluxe',22000, document.getElementById('cantidad4').value)">
+    Agregar al carrito
+    </button>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+    <p>PetCare Veterinaria</p>
+</footer>
+
+</body>
+</html>
